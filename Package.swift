@@ -15,7 +15,7 @@ let package = Package(
     ],
     targets: [
            .binaryTarget(
-               name: "VLCDemo",
+               name: "ios-MobileVLCKit",
                url: "https://github.com/ELDMandateDev/ios-MobileVLCKit/releases/download/1.0.0/MobileVLCKit.xcframework.zip",
                checksum: "460e74022b0097291cd95c8c5a73ab69db9dfd338b54c08d1f18ad2e51979e4c"
            )
